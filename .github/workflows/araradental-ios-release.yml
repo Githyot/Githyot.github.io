@@ -1,0 +1,29 @@
+name: Araradental iPhone - lançamento
+
+on:
+  push:
+    paths:
+      - "araradental-ios/ipa/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar cada .ipa que ainda não tem lançamento
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for f in araradental-ios/ipa/Araradental-v*.ipa; do
+            n=$(basename "$f" .ipa | sed 's/.*-v//')
+            tag="araradental-ios-v$n"
+            if ! gh release view "$tag" >/dev/null 2>&1; then
+              gh release create "$tag" "$f" --target "$GITHUB_SHA" \
+                --title "Araradental v$n para iPhone" \
+                --notes "Instale pelo FlareStore/AltStore/SideStore com a fonte https://raw.githubusercontent.com/Githyot/Githyot.github.io/${GITHUB_REF_NAME}/araradental-ios/apps.json"
+            fi
+          done

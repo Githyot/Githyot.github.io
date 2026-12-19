@@ -1,0 +1,40 @@
+{
+  "name": "Araradental",
+  "identifier": "com.araradental.source",
+  "subtitle": "App da clínica Araradental para iPhone",
+  "description": "Fonte do app Araradental para iPhone. Cada nova versão aparece aqui com o número subindo.",
+  "iconURL": "https://raw.githubusercontent.com/Githyot/Githyot.github.io/claude/project-thread-u7jdyu/araradental-ios/icone.png",
+  "website": "https://github.com/Githyot/Githyot.github.io/tree/claude/project-thread-u7jdyu/araradental-ios",
+  "tintColor": "#14A08C",
+  "apps": [
+    {
+      "name": "Araradental",
+      "bundleIdentifier": "com.araradental.app",
+      "developerName": "Araradental",
+      "subtitle": "CRM e clínica no iPhone",
+      "localizedDescription": "Abre o Araradental do computador da clínica no iPhone. Na primeira vez, digite o endereço do servidor (sem porta usa :3000). Menu: dois dedos por 1 segundo ou chacoalhar o celular.",
+      "iconURL": "https://raw.githubusercontent.com/Githyot/Githyot.github.io/claude/project-thread-u7jdyu/araradental-ios/icone.png",
+      "tintColor": "#14A08C",
+      "category": "utilities",
+      "screenshotURLs": [],
+      "version": "198",
+      "versionDate": "2026-12-03",
+      "versionDescription": "Primeira versão para iPhone.",
+      "downloadURL": "https://raw.githubusercontent.com/Githyot/Githyot.github.io/claude/project-thread-u7jdyu/araradental-ios/ipa/Araradental-v198.ipa",
+      "size": 1777869,
+      "versions": [
+        {
+          "version": "198",
+          "buildVersion": "198",
+          "date": "2026-12-03",
+          "localizedDescription": "Primeira versão para iPhone.",
+          "downloadURL": "https://raw.githubusercontent.com/Githyot/Githyot.github.io/claude/project-thread-u7jdyu/araradental-ios/ipa/Araradental-v198.ipa",
+          "size": 1777869,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": { "entitlements": [], "privacy": {} }
+    }
+  ],
+  "news": []
+}
